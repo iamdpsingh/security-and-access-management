@@ -19,4 +19,4 @@ Reviewed 2026-12-03. These sources support component-level decisions; they do no
 - SQLite gives a small, persistent, transactional standalone system. Serializing policy checks with mutations is simpler to reason about than a distributed policy cache. It trades throughput and availability for a clear initial consistency model.
 - Python/FastAPI provides strict input models and an inspectable HTTP contract. No framework-generated login endpoint or OAuth claim is assumed.
 
-No financial dataset, model API, vendor credentials, or paid infrastructure is needed. Runtime library licenses are available in the locked packages' distributions; no third-party source was copied into this repository. The repository does not grant a new project license on the user's behalf.
+No financial dataset, model API, vendor credentials, or paid infrastructure is needed. Runtime library licenses are available in the locked packages' distributions; no third-party source was copied into this repository. The user subsequently authorized MIT licensing with owner attribution; see LICENSE and README.md. Third-party packages retain their own licenses.

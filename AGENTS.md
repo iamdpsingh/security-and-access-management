@@ -9,3 +9,5 @@ Keep authentication, authorization, and mutation in the same transaction. Reject
 Run `uv sync --locked`, `uv run ruff check .`, `uv run ruff format --check .`, `uv run pytest --cov=platform_iam --cov-fail-under=95`, and `uv run python scripts/smoke.py` after relevant changes. Rerun benchmarks when behavior or dependencies change. Record actual evidence and limits. Update the central registry and progress when completing a release.
 
 Version 0.1 is a local single-host implementation. Do not claim production identity-provider readiness or deploy publicly as part of routine work.
+
+This source repository must be public and MIT licensed. Preserve Dhruv Pratap Singh’s owner attribution and verified profile links in LICENSE and README.md. Follow the sibling context repository’s PUBLICATION_POLICY.md. Public source code does not authorize exposing the running service.

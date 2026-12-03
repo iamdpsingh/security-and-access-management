@@ -72,3 +72,13 @@ uv build
 Benchmarks use in-process HTTP requests, temporary SQLite, and synthetic data. They establish a small local baseline, not production capacity. Tests exercise actual Argon2 and Fernet, a temporary real database, and a controllable clock for expiry tests. No production data, external source, model, or trading system is needed.
 
 Shared platform context: https://github.com/iamdpsingh/financial-platform-context
+
+## Owner and license
+
+Owned and maintained by **Dhruv Pratap Singh**.
+
+- [GitHub](https://github.com/iamdpsingh)
+- [LinkedIn](https://in.linkedin.com/in/dhruvpratapsingh30)
+- [Portfolio](https://iamdpsingh.vercel.app/)
+
+Licensed under the [MIT License](LICENSE). Owner and profile details are informational attribution, not extra license conditions. Third-party dependencies retain their own licenses.
