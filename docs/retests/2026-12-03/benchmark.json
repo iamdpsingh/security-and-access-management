@@ -1,0 +1,30 @@
+{
+  "environment": {
+    "python": "3.12.12",
+    "system": "Darwin",
+    "release": "27.0.0",
+    "architecture": "arm64"
+  },
+  "scope": "in-process TestClient; temporary local SQLite; synthetic data; Argon2id m=19456,t=2,p=1; 10 logins and 200 authorized secret reads",
+  "login": {
+    "requests": 10,
+    "median_ms": 12.953,
+    "p95_ms": 13.233,
+    "p95_budget_ms": 1000,
+    "passed": true
+  },
+  "secret_read_sequential": {
+    "requests": 100,
+    "median_ms": 1.185,
+    "p95_ms": 1.438,
+    "p95_budget_ms": 250,
+    "passed": true
+  },
+  "secret_read_concurrency_4": {
+    "requests": 100,
+    "median_ms": 1.699,
+    "p95_ms": 10.586,
+    "p95_budget_ms": 1000,
+    "passed": true
+  }
+}
